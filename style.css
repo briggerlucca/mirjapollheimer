@@ -1494,6 +1494,7 @@ section { padding: var(--xl) var(--md); }
   .timeline-item:nth-child(odd),
   .timeline-item:nth-child(even) { transform: translateY(16px); }
   .timeline-item.visible { opacity: 1; transform: translateY(0); }
+  .timeline-item { grid-template-columns: 48px 24px 1fr; gap: 0 1rem; }
 
   .wettkampf-item { transform: translateY(16px); }
   .wettkampf-item.visible { opacity: 1; transform: translateY(0); }
@@ -1511,7 +1512,7 @@ section { padding: var(--xl) var(--md); }
   .page-banner { padding-top: calc(var(--xl) + 100px); padding-left: var(--md); padding-right: var(--md); overflow: hidden; }
   .page-banner-title { font-size: clamp(20px, 7vw, 64px); word-break: break-word; overflow-wrap: break-word; }
 
-  .kontakt-item { grid-template-columns: 75px 1fr; padding: 0.9rem 1rem; }
+  .kontakt-item { grid-template-columns: 105px 1fr; padding: 0.9rem 1rem; }
   .kontakt-value { font-size: 0.82rem; }
 
   #lightbox {
